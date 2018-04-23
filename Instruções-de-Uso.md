@@ -13,7 +13,7 @@
 ![Visão Criar Pedido](https://i.gyazo.com/ce9f956af2953894f4fbb3b1d844d672.png)
 
 1. Selecione o lanche que deseja adicionar ao pedido e pressione o botão "**Adicionar lanche**". O usuário poderá adicionar quantos lanches quiser.
-2. Os lanches adicionados serão listados abaixo, onde o usuário poderá remover o lanche do pedido clicando no botão "X" vermelho a esquerda, ou você poderá alterar os ingredientes do mesmo.
+2. Os lanches adicionados serão listados abaixo, onde o usuário poderá remover o lanche do pedido clicando no botão "X" vermelho a esquerda, ou poderá alterar os ingredientes do mesmo.
 
 ![Visão lanche adicionado ao pedido](https://i.gyazo.com/af3ca571be1785c51d4e143b184b5f5c.png)
 
@@ -22,7 +22,7 @@
 
 ![Visão Alterar Ingredientes](https://i.gyazo.com/738132c01b0a2c61bd74e3da52338bd0.png)
 
-1. Selecione o ingrediente que deseja adicionar ao lanche e pressione o botão "**Adicionar ingrediente**". O usuário poderá adicionar quantos ingredientes quiser.
+1. Selecione o ingrediente que deseja adicionar ao lanche e pressione o botão "**Adicionar ingrediente**". O usuário poderá adicionar quantos ingredientes quiser. Caso o ingrediente já esteja no lanche, apenas o contador é alterado.
 2. Os ingredientes serão listados abaixo, onde o usuário poderá remover o ingrediente clicando no botão "X" vermelho a esquerda, ou poderá alterar a quantidade dos ingredientes presentes no lanche.
 3. O modal pode ser fechado para que o lanche seja atualizado.
 
